@@ -8,7 +8,16 @@ export default async function handler(req, res) {
     });
   }
 
-  const { name, phone, school, role, message } = req.body;
+  const clean = (v) => (typeof v === "string" ? v : "").trim().slice(0, 2000)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const body = req.body || {};
+  const name = clean(body.name), phone = clean(body.phone), school = clean(body.school),
+        role = clean(body.role), message = clean(body.message);
+
+  if (!name || !phone || !school || !role || !message || !/^\d{10,15}$/.test(phone.replace(/\D/g, ""))) {
+    return res.status(400).json({ success: false, message: "All fields are required" });
+  }
 
   try {
     const transporter = nodemailer.createTransport({
@@ -21,8 +30,8 @@ export default async function handler(req, res) {
 
     await transporter.sendMail({
       from: process.env.EMAIL_USER,
-      to: "dharmatej@villageaiedu.in",
-      subject: "New Village AI Enquiry",
+      to: "villageaiedu@gmail.com",
+      subject: `New Village AI Enquiry: ${school || name}`,
       html: `
         <h2>New Form Submission</h2>
 
@@ -41,7 +50,7 @@ export default async function handler(req, res) {
   } catch (error) {
     return res.status(500).json({
       success: false,
-      error: error.message
+      message: "Could not send email"
     });
   }
 }

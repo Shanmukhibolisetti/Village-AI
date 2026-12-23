@@ -3,13 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Village AI delivers AI education, coding, Python, communication skills, and future-ready technology curriculum for rural schools in India through the IFSAI Programme for Grades 1 to 9.">
-
-  <meta name="keywords" content="Village AI, AI education India, rural schools India, coding for schools, Python for students, AI curriculum, future skills education, village schools, computer education India, AI literacy, school technology programme, IFSAI programme, coding classes for children, rural education transformation, digital education India">
-
+  <title>Village AI | Future-Skills Partner for Schools in India</title>
+  <meta name="description" content="Village AI is a future-skills partner for schools. AI, coding, communication and real-world skills for Grades 1 to 9, from village schools to city schools all over India.">
+  <meta name="keywords" content="Village AI, IFSAI programme, IDEYA workshop, AI teacher training, future skills for schools, AI curriculum for CBSE and state board schools, AI classes for schools in India, AI classes Andhra Pradesh, AI classes Telangana">
   <meta name="author" content="Village AI">
-  <title>Village AI | AI & Coding Education for Rural Schools in India</title>
-  <link rel="icon" type="image/png" href="favicon.jpeg">
+  <link rel="canonical" href="https://www.villageaiedu.in/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#1b6b3a">
+
+  <!-- Link previews on WhatsApp, LinkedIn, Facebook, X -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Village AI">
+  <meta property="og:url" content="https://www.villageaiedu.in/">
+  <meta property="og:title" content="Village AI | Future-Skills Partner for Schools in India">
+  <meta property="og:description" content="Village AI is a future-skills partner for schools. AI, coding, communication and real-world skills for Grades 1 to 9, from village schools to city schools all over India.">
+  <meta property="og:image" content="https://www.villageaiedu.in/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Village AI logo: Empowering Future Minds">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Village AI | Future-Skills Partner for Schools in India">
+  <meta name="twitter:description" content="Village AI is a future-skills partner for schools. AI, coding, communication and real-world skills for Grades 1 to 9, from village schools to city schools all over India.">
+  <meta name="twitter:image" content="https://www.villageaiedu.in/og-image.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
@@ -17,23 +34,27 @@
 </head>
 <body>
 
-  <!-- NAV -->
+  <!-- NAV (shared) -->
   <nav id="navbar">
-    <a class="nav-logo" href="#">
-      <img class="village-ai-logo" src="Village AI Logo.png" alt="logo">
+    <a class="nav-logo" href="index.html" aria-label="Village AI home">
+      <img class="village-ai-logo" src="village-ai-logo.png" alt="Village AI: Empowering Future Minds" width="900" height="207">
     </a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#programme">Programme</a></li>
-      <li><a href="#grades">Grades</a></li>
-      <li><a href="#how">How It Works</a></li>
-      <li><a href="#seminars">Seminars</a></li>
-      <li><a href="#schools">For Schools</a></li>
-      <li><a href="#contact" class="nav-cta">Partner With Us</a></li>
+      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+      <li><a href="programmes.html">Programmes</a></li>
+      <li><a href="grades.html">Grades</a></li>
+      <li><a href="how-it-works.html">How It Works</a></li>
+      <li><a href="benefits.html">Benefits</a></li>
+      <li><a href="seminars.html">Seminars</a></li>
+      <li><a href="for-schools.html">For Schools</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
     </ul>
-    <div class="hamburger" id="hamburger" onclick="toggleMenu(event)" aria-label="Toggle menu">
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false">
       <span></span><span></span><span></span>
-    </div>
+    </button>
   </nav>
+
+  <main>
 
   <!-- HERO -->
   <section class="hero" id="home">
@@ -41,63 +62,64 @@
       <div class="hero-badge">Pilot Programme — Now Enrolling Schools</div>
       <h1 class="hero-title">
         Future Skills for<br>
-        <span class="accent">Every</span> Rural<br>
-        <span class="underline">Child in India</span>
+        <span class="accent">Every</span> Child<br>
+        <span class="underline">in India</span>
       </h1>
       <p class="hero-sub">
-        Village AI brings AI education, coding, and professional skills directly into rural school classrooms — through the IFSAI Programme for Grades 1 to 9.
+        Village AI is a future-skills partner for schools. We bring AI, coding, communication and real-world skills into classrooms, from village schools to city schools.
       </p>
       <div class="hero-buttons">
-        <a href="#contact" class="btn-primary">Partner With Your School</a>
-        <a href="#programme" class="btn-secondary">Learn About IFSAI →</a>
+        <a href="contact.html" class="btn-primary">Partner With Your School</a>
+        <a href="programmes.html" class="btn-secondary">Explore Our Programmes →</a>
       </div>
+      <p class="hero-company">Village AI Nexus Private Limited, a registered company in India</p>
     </div>
     <div class="hero-visual">
       <div class="hero-card">
         <div class="hero-card-label">IFSAI Programme — Grades Covered</div>
         <div class="grade-grid">
 
-          <a href="#grade1" class="grade-pill">
+          <a href="grades.html#grade1" class="grade-pill">
             Grade 1
             <span>Digital Foundations</span>
           </a>
 
-          <a href="#grade2" class="grade-pill">
+          <a href="grades.html#grade2" class="grade-pill">
             Grade 2
             <span>Digital Explorers</span>
           </a>
 
-          <a href="#grade3" class="grade-pill">
+          <a href="grades.html#grade3" class="grade-pill">
             Grade 3
             <span>Tech Creators</span>
           </a>
 
-          <a href="#grade4" class="grade-pill">
+          <a href="grades.html#grade4" class="grade-pill">
             Grade 4
             <span>Python Beginners</span>
           </a>
 
-          <a href="#grade5" class="grade-pill">
+          <a href="grades.html#grade5" class="grade-pill">
             Grade 5
             <span>Python Intermediate</span>
           </a>
 
-          <a href="#grade6" class="grade-pill">
+          <a href="grades.html#grade6" class="grade-pill">
             Grade 6
             <span>Data & AI</span>
           </a>
 
-          <a href="#grade7" class="grade-pill">
+          <a href="grades.html#grade7" class="grade-pill">
             Grade 7
             <span>Web & Apps</span>
           </a>
 
-          <a href="#grade8" class="grade-pill">
+          <a href="grades.html#grade8" class="grade-pill">
             Grade 8
             <span>Applied AI</span>
           </a>
 
-          <a href="#grade9" class="grade-pill">
+          <a href="grades.html#grade9" class="grade-pill">
             Grade 9
             <span>Capstone</span>
           </a>
@@ -148,447 +170,127 @@
   <section class="problem" id="why">
     <div class="section-header reveal">
       <span class="section-label">The Problem</span>
-      <h2 class="section-title">The skills gap is growing.<br>Rural children are falling behind.</h2>
-      <p class="section-sub">City schools have coding labs, AI tools, and industry connections. Most rural schools have none of this. Village AI exists to close that gap — permanently.</p>
+      <h2 class="section-title">The skills gap is growing.<br>Most students are falling behind.</h2>
+      <p class="section-sub">A few top schools have coding labs, AI tools and industry connections. Most schools still have none of this. Village AI exists to close that gap for every school.</p>
     </div>
     <div class="problem-grid">
       <div class="problem-card reveal">
         <span class="problem-icon">🏙️</span>
-        <h3>City vs Village Gap</h3>
-        <p>Children in urban India are learning Python, AI, and data science from Grade 3. Rural children are still learning basic MS Paint. The gap widens every year.</p>
+        <h3>Old Syllabus, New World</h3>
+        <p>Many schools still teach the same basic computer lessons they taught ten years ago, while the world has moved to AI, coding and data. The gap widens every year.</p>
       </div>
       <div class="problem-card reveal">
         <span class="problem-icon">💼</span>
         <h3>Jobs Require New Skills</h3>
-        <p>The fastest-growing jobs in India — in tech, data, AI, and digital services — require skills that rural students are simply never taught. Not because they cannot learn. Because no one taught them.</p>
+        <p>The fastest-growing jobs in India — in tech, data, AI, and digital services — require skills that most school students are simply never taught. Not because they cannot learn. Because no one taught them.</p>
       </div>
       <div class="problem-card reveal">
         <span class="problem-icon">🧑‍🏫</span>
         <h3>No Trained Teachers</h3>
-        <p>Rural schools want to upgrade. But qualified computer and AI teachers are concentrated in cities. Schools cannot hire what is not available.</p>
+        <p>Schools want to upgrade. But qualified computer and AI teachers are hard to find and harder to keep. Schools cannot hire what is not available.</p>
       </div>
       <div class="problem-card reveal">
         <span class="problem-icon">📱</span>
         <h3>Awareness is Missing</h3>
-        <p>Parents and principals in rural areas have not been shown what AI is, why it matters, and how it will affect their children's futures. The conversation has not reached them yet.</p>
+        <p>Many parents and principals have not been shown what AI is, why it matters, and how it will affect their children's futures. The conversation has not reached them yet.</p>
       </div>
     </div>
   </section>
 
-  <!-- IFSAI PROGRAMME -->
-  <section id="programme" style="background: var(--cream);">
-    <div class="ifsai-layout">
-      <div>
-        <div class="section-header reveal">
-          <span class="section-label">The IFSAI Programme</span>
-          <h2 class="section-title">Integrated Future Skills & AI Curriculum</h2>
-          <p class="section-sub">A structured, complete curriculum for Grades 1–9 built specifically for rural Indian schools. Three pillars. Nine grade levels. One connected journey.</p>
-        </div>
-        <div class="pillar-list">
-          <div class="pillar reveal">
-            <div class="pillar-icon tech">💻</div>
-            <div>
-              <h4>Technology</h4>
-              <p>Coding with Scratch and Python, computational thinking, AI awareness, data literacy, and applied digital tools.</p>
-            </div>
-          </div>
-          <div class="pillar reveal">
-            <div class="pillar-icon comm">🗣️</div>
-            <div>
-              <h4>Communication</h4>
-              <p>English speaking confidence, structured presentations, project pitches, and professional communication skills.</p>
-            </div>
-          </div>
-          <div class="pillar reveal">
-            <div class="pillar-icon prac">🔨</div>
-            <div>
-              <h4>Practical Learning</h4>
-              <p>Project-based education where students build real things, solve real problems, and present to real audiences.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- GRADES -->
-  <section class="grades" id="grades">
+  <!-- PROGRAMMES (short) -->
+  <section style="background: var(--cream);">
     <div class="section-header reveal">
-      <span class="section-label">Grade-by-Grade Journey</span>
-      <h2 class="section-title">Nine years. One connected learning path.</h2>
-      <p class="section-sub">Every grade builds on the one before it. A child who joins in Grade 1 graduates Grade 9 ready to enter any technology field — or build their own.</p>
-    </div>
-    <div class="grades-grid">
-      <div class="grade-card reveal" id="grade1">
-        <div class="grade-card-num">Grade 1</div>
-        <div class="grade-card-name">Digital Foundations</div>
-        <span class="grade-card-tag tag-green">🌱 Beginner</span>
-        <ul class="grade-card-topics">
-          <li>Parts of a computer</li>
-          <li>Input and Output</li>
-          <li>IF-THEN decisions</li>
-          <li>What is AI?</li>
-          <li>Digital safety</li>
-        </ul>
-      </div>
-      <div class="grade-card reveal" id="grade2">
-        <div class="grade-card-num">Grade 2</div>
-        <div class="grade-card-name">Digital Explorers</div>
-        <span class="grade-card-tag tag-green">🔭 Foundation</span>
-        <ul class="grade-card-topics">
-          <li>Algorithms</li>
-          <li>Loops and Patterns</li>
-          <li>Machine Learning basics</li>
-          <li>Typing skills</li>
-          <li>Digital citizenship</li>
-        </ul>
-      </div>
-      <div class="grade-card reveal" id="grade3">
-        <div class="grade-card-num">Grade 3</div>
-        <div class="grade-card-name">Tech Creators</div>
-        <span class="grade-card-tag tag-gold">🛠️ Creator</span>
-        <ul class="grade-card-topics">
-          <li>Scratch programming</li>
-          <li>Sprites & animations</li>
-          <li>Conditionals & variables</li>
-          <li>AI ethics & fairness</li>
-          <li>MS Word</li>
-        </ul>
-      </div>
-      <div class="grade-card reveal" id="grade4">
-        <div class="grade-card-num">Grade 4</div>
-        <div class="grade-card-name">Python Beginners</div>
-        <span class="grade-card-tag tag-gold">🐍 Coder</span>
-        <ul class="grade-card-topics">
-          <li>Python: print, variables</li>
-          <li>Data types</li>
-          <li>Conditions & loops</li>
-          <li>Functions</li>
-          <li>MS Excel</li>
-        </ul>
-      </div>
-      <div class="grade-card reveal" id="grade5">
-        <div class="grade-card-num">Grade 5</div>
-        <div class="grade-card-name">Python Intermediate</div>
-        <span class="grade-card-tag tag-gold">🐍 Builder</span>
-        <ul class="grade-card-topics">
-          <li>Lists & Dictionaries</li>
-          <li>File handling</li>
-          <li>Modules & libraries</li>
-          <li>Mini projects</li>
-          <li>MS PowerPoint</li>
-        </ul>
-      </div>
-      <div class="grade-card reveal" id="grade6">
-        <div class="grade-card-num">Grade 6</div>
-        <div class="grade-card-name">Data & AI</div>
-        <span class="grade-card-tag tag-blue">📊 Analyst</span>
-        <ul class="grade-card-topics">
-          <li>Data analysis basics</li>
-          <li>pandas introduction</li>
-          <li>AI tools & prompting</li>
-          <li>Real-world AI projects</li>
-          <li>Prompt engineering</li>
-        </ul>
-      </div>
-      <div class="grade-card reveal" id="grade7">
-        <div class="grade-card-num">Grade 7</div>
-        <div class="grade-card-name">Web & Apps</div>
-        <span class="grade-card-tag tag-blue">🌐 Developer</span>
-        <ul class="grade-card-topics">
-          <li>HTML basics</li>
-          <li>CSS styling</li>
-          <li>Build a webpage</li>
-          <li>How the internet works</li>
-          <li>Web project showcase</li>
-        </ul>
-      </div>
-      <div class="grade-card reveal" id="grade8">
-        <div class="grade-card-num">Grade 8</div>
-        <div class="grade-card-name">Applied AI</div>
-        <span class="grade-card-tag tag-blue">🤖 AI Builder</span>
-        <ul class="grade-card-topics">
-          <li>Training simple models</li>
-          <li>Working with APIs</li>
-          <li>Real-world AI projects</li>
-          <li>Data for AI</li>
-          <li>AI in Indian society</li>
-        </ul>
-      </div>
-      <div class="grade-card reveal" id="grade9">
-        <div class="grade-card-num">Grade 9</div>
-        <div class="grade-card-name">Capstone</div>
-        <span class="grade-card-tag tag-green">🏆 Graduate</span>
-        <ul class="grade-card-topics">
-          <li>Full project: design to launch</li>
-          <li>Pitching to an audience</li>
-          <li>Portfolio building</li>
-          <li>Career pathways in tech</li>
-          <li>Graduation showcase</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section id="how" style="background: var(--cream);">
-    <div class="how">
-      <div>
-        <div class="section-header reveal">
-          <span class="section-label">How It Works</span>
-          <h2 class="section-title">Simple for schools. Powerful for students.</h2>
-          <p class="section-sub">Village AI handles everything — teacher, curriculum, materials, and support. The school simply provides the classroom and the students.</p>
-        </div>
-        <div class="steps">
-          <div class="step reveal">
-            <div class="step-num">01</div>
-            <div>
-              <h4>We partner with your school</h4>
-              <p>Village AI meets with the principal, understands the school's setup, and agrees on the programme structure. No financial outlay from the school.</p>
-            </div>
-          </div>
-          <div class="step reveal">
-            <div class="step-num">02</div>
-            <div>
-              <h4>We deploy a trained IFSAI teacher</h4>
-              <p>One certified Village AI teacher is placed at each school branch. Your existing computer staff works alongside as support — and we pay their salary for that role.</p>
-            </div>
-          </div>
-          <div class="step reveal">
-            <div class="step-num">03</div>
-            <div>
-              <h4>IFSAI replaces the computer period</h4>
-              <p>No new period is added. IFSAI slots into the existing computer class. Zero timetable disruption. Zero hiring by the school.</p>
-            </div>
-          </div>
-          <div class="step reveal">
-            <div class="step-num">04</div>
-            <div>
-              <h4>Students learn, build, and present</h4>
-              <p>Every term ends with a showcase event where students present their projects to parents — building confidence alongside technical skills.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="how-visual">
-        <div class="model-card reveal">
-          <div class="model-card-title">What Village AI Provides</div>
-          <div class="model-row"><span class="model-row-label">Trained IFSAI Teacher</span><span class="model-row-badge">✓ Included</span></div>
-          <div class="model-row"><span class="model-row-label">Complete Curriculum (Gr 1–9)</span><span class="model-row-badge">✓ Included</span></div>
-          <div class="model-row"><span class="model-row-label">Workbooks & Assessments</span><span class="model-row-badge">✓ Included</span></div>
-          <div class="model-row"><span class="model-row-label">Student Certificates</span><span class="model-row-badge">✓ Included</span></div>
-          <div class="model-row"><span class="model-row-label">Industry Seminar Access</span><span class="model-row-badge">✓ Included</span></div>
-          <div class="model-row"><span class="model-row-label">Showcase Event Support</span><span class="model-row-badge">✓ Included</span></div>
-          <div class="model-row"><span class="model-row-label">Marketing Kit & Co-branding</span><span class="model-row-badge">✓ Included</span></div>
-          <div class="model-row"><span class="model-row-label">Support Staff Salary</span><span class="model-row-badge">✓ We Pay</span></div>
-        </div>
-        <div class="model-card reveal">
-          <div class="model-card-title">What the School Provides</div>
-          <div class="model-row"><span class="model-row-label">Existing Computer Lab</span><span class="model-row-badge" style="background:rgba(212,150,10,0.12);color:var(--gold);">School</span></div>
-          <div class="model-row"><span class="model-row-label">Students (Grades 1–9)</span><span class="model-row-badge" style="background:rgba(212,150,10,0.12);color:var(--gold);">School</span></div>
-          <div class="model-row"><span class="model-row-label">Existing Computer Staff</span><span class="model-row-badge" style="background:rgba(212,150,10,0.12);color:var(--gold);">School</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SEMINARS -->
-  <section class="seminars" id="seminars">
-    <div class="section-header reveal">
-      <span class="section-label">Industry Seminars</span>
-      <h2 class="section-title">Professionals from India's biggest tech companies — in your classroom.</h2>
-      <p class="section-sub">Every enrolled student gets access to live industry seminars from professionals at India's leading technology companies. Rural children meet the real world.</p>
-    </div>
-    <div class="seminar-logos reveal">
-      <div class="seminar-logo">Google</div>
-      <div class="seminar-logo">TCS</div>
-      <div class="seminar-logo">Infosys</div>
-      <div class="seminar-logo">Wipro</div>
-      <div class="seminar-logo">Microsoft</div>
-      <div class="seminar-logo">Amazon</div>
-    </div>
-    <div class="seminar-callout reveal">
-      <div class="seminar-callout-icon">🎤</div>
-      <div>
-        <h4>Why this matters for rural students</h4>
-        <p>
-          <ul>
-            <li style="color: white;">A student from rural area have limited access to professionals working in technology, innovation, business and global industries. That is why IFSAI programme includes industry interaction sessions from professionals. This helps students to understand our technology is used in the real world and how future careers are evolving.</li>
-            <li style="color: white;">At VillageAI, we believe every child deserves not only education - but also inspiration, exposure and the confidence to dream bigger.</li>
-          </ul>
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CERTIFICATE -->
-  <section id="certificate" style="background: var(--cream);">
-    <div class="cert-layout">
-      <div>
-        <div class="section-header reveal">
-          <span class="section-label">Recognition</span>
-          <h2 class="section-title">Every student earns a Village AI certificate.</h2>
-          <p class="section-sub">At the end of each academic year, every IFSAI student receives a digital Village AI certificate — a recognised credential that reflects real skills learned and real projects built.</p>
-        </div>
-        <ul class="grade-card-topics" style="font-size: 15px; color: var(--muted); line-height: 2; list-style: none; margin-top: 24px;">
-          <li style="display:flex;align-items:center;gap:10px;padding:4px 0;"><span style="color:var(--green);font-size:13px;">→</span> Issued digitally — shareable by parents and students</li>
-          <li style="display:flex;align-items:center;gap:10px;padding:4px 0;"><span style="color:var(--green);font-size:13px;">→</span> Grade-specific — reflects the programme completed</li>
-          <li style="display:flex;align-items:center;gap:10px;padding:4px 0;"><span style="color:var(--green);font-size:13px;">→</span> Recognised as a Village AI IFSAI credential</li>
-          <li style="display:flex;align-items:center;gap:10px;padding:4px 0;"><span style="color:var(--green);font-size:13px;">→</span> Presented at the annual Showcase Event</li>
-        </ul>
-      </div>
-      <div class="cert-visual reveal">
-        <div class="cert-header">
-          <div class="cert-org">Village AI — IFSAI Programme</div>
-          <div class="cert-title-big">Certificate of Completion</div>
-          <div class="cert-subtitle">Integrated Future Skills & AI Curriculum</div>
-        </div>
-        <div class="cert-divider"></div>
-        <div class="cert-body">
-          <p>This is to certify that</p>
-          <div class="cert-name">Avi Kumar</div>
-          <p>has successfully completed the IFSAI Programme</p>
-          <p class="cert-programme">Grade 4 — Python Beginners · Academic Year 2025–26</p>
-        </div>
-        <div class="cert-divider"></div>
-        <div class="cert-footer">
-          <div>
-            <div style="font-size:11px;color:var(--muted);margin-bottom:4px;">Programme Director</div>
-            <div style="font-family:'Playfair Display',serif;font-size:15px;font-weight:700;color:var(--green-d);border-bottom:1.5px solid var(--ink);padding-bottom:2px;">Village AI</div>
-          </div>
-          <div class="cert-seal">VILLAGE<br>AI<br>✦</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOR SCHOOLS -->
-  <section class="schools" id="schools">
-    <div class="section-header reveal">
-      <span class="section-label">For School Principals</span>
-      <h2 class="section-title">Why schools choose to partner with Village AI.</h2>
-      <p class="section-sub">Village AI is not an add-on. It is a complete upgrade to your computer programme — with no extra cost, no extra periods, and no disruption to your school's routine.</p>
+      <span class="section-label">Our Programmes</span>
+      <h2 class="section-title">One future-skills partner, three ways to start.</h2>
+      <p class="section-sub">From a full Grade 1 to 9 curriculum to a 3-day workshop and teacher training, schools choose what fits them.</p>
     </div>
     <div class="benefits-grid">
       <div class="benefit-card reveal">
+        <span class="benefit-icon">💻</span>
+        <h3>IFSAI Programme</h3>
+        <p>Integrated Future Skills & AI Curriculum for Grades 1 to 9, taught in your existing computer period.</p>
+        <a class="card-link" href="programmes.html#ifsai">Learn more →</a>
+      </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">💡</span>
+        <h3>IDEYA Workshop</h3>
+        <p>A 3-day hands-on workshop for Classes 5 to 9 where students explore, design and present ideas.</p>
+        <a class="card-link" href="programmes.html#ideya">Learn more →</a>
+      </div>
+      <div class="benefit-card reveal">
         <span class="benefit-icon">👩‍🏫</span>
-        <h3>We Bring the Teacher</h3>
-        <p>A fully trained, certified IFSAI teacher is deployed to your school. Your existing computer staff works alongside as support — and Village AI pays their salary for that supporting role.</p>
-      </div>
-      <div class="benefit-card reveal">
-        <span class="benefit-icon">📅</span>
-        <h3>Zero Timetable Disruption</h3>
-        <p>IFSAI replaces your existing computer period. Not one extra minute is added to the school day. No timetable changes. No new periods. Nothing to reorganise.</p>
-      </div>
-      <div class="benefit-card reveal">
-        <span class="benefit-icon">💰</span>
-        <h3>No Financial Risk to School</h3>
-        <p>The school has no financial outlay. The programme is funded through a small activity fee collected from parents. The school retains an administration charge per student.</p>
-      </div>
-      <div class="benefit-card reveal">
-        <span class="benefit-icon">📚</span>
-        <h3>Complete, Ready-Made Curriculum</h3>
-        <p>Every lesson plan, workbook, assessment, and project guide is provided by Village AI — printed and ready. Your school does not write a single page.</p>
-      </div>
-      <div class="benefit-card reveal">
-        <span class="benefit-icon">🏅</span>
-        <h3>Your School Stands Apart</h3>
-        <p>Become the first school in your district to offer a structured AI and coding programme. Parents notice. Admissions reflect it. Your school leads instead of follows.</p>
-      </div>
-      <div class="benefit-card reveal">
-        <span class="benefit-icon">🤝</span>
-        <h3>Founding Partner Status</h3>
-        <p>Pilot schools receive priority support, closest involvement in curriculum development, and the recognition of being founding partners of the Village AI programme.</p>
+        <h3>60-Day Teacher Training</h3>
+        <p>Trains your own teachers to use AI for lesson planning, worksheets and assessment.</p>
+        <a class="card-link" href="programmes.html#teacher-training">Learn more →</a>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div>
-          <span class="section-label">Get in Touch</span>
-          <h2 class="section-title" style="color:var(--white);font-size:clamp(24px,3vw,40px);">Ready to bring Village AI to your school?</h2>
-          <p style="font-size:15px;color:rgba(255,255,255,0.65);line-height:1.7;margin: 16px 0 32px;">Whether you are a school principal, a parent, or someone who believes in rural education — we would love to hear from you. Fill in the form and we will be in touch within 24 hours.</p>
-        </div>
-        <div class="contact-detail">
-          <div class="contact-detail-icon">📧</div>
-          <div>
-            <div class="contact-detail-label">Email</div>
-            <div class="contact-detail-value">dharmatej@villageaiedu.in</div>
-          </div>
-        </div>
-        <div class="contact-detail">
-          <div class="contact-detail-icon">📱</div>
-          <div>
-            <div class="contact-detail-label">WhatsApp</div>
-            <div class="contact-detail-value">+91 89780 94759</div>
-          </div>
-        </div>
-        <div class="contact-detail">
-          <div class="contact-detail-icon">📍</div>
-          <div>
-            <div class="contact-detail-label">Currently Serving</div>
-            <div class="contact-detail-value">AP & TG</div>
-          </div>
-        </div>
-        <div class="contact-detail">
-          <div class="contact-detail-icon">🕐</div>
-          <div>
-            <div class="contact-detail-label">Response Time</div>
-            <div class="contact-detail-value">Within 24 hours</div>
-          </div>
-        </div>
+  <!-- BENEFITS (short) -->
+  <section class="schools">
+    <div class="section-header reveal">
+      <span class="section-label">Benefits</span>
+      <h2 class="section-title">Why it matters for everyone in your school.</h2>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">🎓</span>
+        <h3>Students</h3>
+        <p>Learn to use AI to understand lessons, clear doubts and prepare for exams in every subject.</p>
       </div>
-      <div class="contact-form-wrap reveal">
-        <form id="contactForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label>Your Name</label>
-              <input type="text" id="fname" name="name" placeholder="Full name" />
-            </div>
-            <div class="form-group">
-              <label>Mobile Number</label>
-              <input type="tel" id="fphone" name="phone" placeholder="+91 XXXXX XXXXX" />
-            </div>
-          </div>
-          <div class="form-group">
-            <label>School Name</label>
-            <input type="text" id="fschool" name="school" placeholder="Name of your school" />
-          </div>
-          <div class="form-group">
-            <label>Your Role</label>
-            <select id="frole" name="role">
-              <option value="">Select your role</option>
-              <option>School Principal / Management</option>
-              <option>Teacher</option>
-              <option>Parent</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label>Message (Optional)</label>
-            <textarea id="fmessage" name="message" placeholder="Any questions or details you'd like to share..."></textarea>
-          </div>
-          <button class="btn-submit" type="submit">Send Message →</button>
-        </form>
-        <div class="form-success" id="formSuccess">
-          <span class="form-success-icon">✅</span>
-          <h3>Thank you!</h3>
-          <p>We have received your message and will get back to you within 24 hours. We look forward to speaking with you.</p>
-        </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">🏫</span>
+        <h3>Schools</h3>
+        <p>A trained teacher, a ready-made curriculum and no disruption to your timetable.</p>
       </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">🧑‍🏫</span>
+        <h3>Teachers</h3>
+        <p>Use AI to plan lessons, make worksheets and save hours of routine work.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <span class="benefit-icon">👪</span>
+        <h3>Parents</h3>
+        <p>Children who study smarter, use AI safely and show visible progress every year.</p>
+      </div>
+    </div>
+    <div class="section-more reveal"><a href="benefits.html" class="btn-primary">See All Benefits →</a></div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="cta-band">
+    <div class="cta-inner reveal">
+      <div>
+        <h2 class="section-title">Ready to make your school future-ready?</h2>
+        <p class="section-sub">Tell us about your school and we will get back to you within 24 hours.</p>
+      </div>
+      <a href="contact.html" class="btn-cta">Talk to Us →</a>
     </div>
   </section>
 
-  <!-- FOOTER -->
+  </main>
+
+  <!-- FOOTER (shared) -->
   <footer>
     <div>
-      <div class="footer-logo">Village <span>AI</span></div>
-      <div class="footer-tagline">Empowering Rural Potential</div>
+      <a class="footer-brand" href="index.html" aria-label="Village AI home"><img src="village-ai-logo.png" alt="Village AI: Empowering Future Minds" width="720" height="165" loading="lazy"></a>
     </div>
-    <div class="footer-copy">© 2025 Village AI. All rights reserved.</div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="programmes.html">Programmes</a></li>
+      <li><a href="grades.html">Grades</a></li>
+      <li><a href="how-it-works.html">How It Works</a></li>
+      <li><a href="benefits.html">Benefits</a></li>
+      <li><a href="seminars.html">Seminars</a></li>
+      <li><a href="for-schools.html">For Schools</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="footer-company">
+      <p class="footer-copy">© 2026 Village AI Nexus Private Limited. All rights reserved.</p>
+      <p>CIN: U85499AP2026PTC130123</p>
+      <p>Registered office: 4-23-9 And 1, Near SBI ATM, Mamidikuduru, Mamidikuduru, East Godavari&nbsp;-&nbsp;533247, Andhra Pradesh</p>
+      <p>Queries and grievances: Dharma Teja (Founder), <a href="tel:+918978094759">+91 89780 94759</a>, <a href="mailto:villageaiedu@gmail.com">villageaiedu@gmail.com</a></p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
