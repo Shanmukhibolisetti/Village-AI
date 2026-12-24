@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/how-it-works.html", "destination": "/for-schools.html#how", "permanent": false },
+    { "source": "/benefits.html", "destination": "/programmes.html#study", "permanent": false },
+    { "source": "/seminars.html", "destination": "/programmes.html#ifsai", "permanent": false }
+  ]
+}
