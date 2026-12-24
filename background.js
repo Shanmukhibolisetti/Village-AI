@@ -1,5 +1,6 @@
 // The shining background: one slow, flowing sheet of light behind every page.
 // It changes colour with the story, follows the pointer softly and moves a little faster while scrolling.
+// Where the device asks for less motion, the light still flows, but slowly, and ignores the pointer and scrolling.
 (() => {
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const canvas = document.createElement("canvas");
@@ -72,9 +73,9 @@ void main(){
   };
   addEventListener("resize", fit); fit();
   let mx = .7, my = .6, tx = mx, ty = my, time = 20, last = 0, seen = scrollY;
-  addEventListener("pointermove", (e) => { tx = e.clientX / innerWidth; ty = 1 - e.clientY / innerHeight; }, { passive: true });
+  if (!calm) addEventListener("pointermove", (e) => { tx = e.clientX / innerWidth; ty = 1 - e.clientY / innerHeight; }, { passive: true });
   const draw = () => {
-    gl.uniform1f(u.t, time); gl.uniform3f(u.mood, ...now); gl.uniform2f(u.mouse, mx, my); gl.uniform1f(u.drift, -scrollY / innerHeight * .16);
+    gl.uniform1f(u.t, time); gl.uniform3f(u.mood, ...now); gl.uniform2f(u.mouse, mx, my); gl.uniform1f(u.drift, calm ? 0 : -scrollY / innerHeight * .16);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   };
   const loop = (ms) => {
@@ -82,11 +83,10 @@ void main(){
     if (document.hidden || ms - last < 30) return;
     const dt = Math.min(.1, (ms - last) / 1000); last = ms;
     const speed = Math.min(2.5, Math.abs(scrollY - seen) / 60); seen = scrollY;
-    time += dt * (1 + speed);
+    time += dt * (calm ? .7 : 1 + speed);
     mx += (tx - mx) * .05; my += (ty - my) * .05;
     now.forEach((v, i) => { now[i] = v + (goal[i] - v) * .045; });
     draw();
   };
-  if (calm) { window.setMood = (name) => { (MOODS[name] || []).forEach((v, i) => { now[i] = v; }); draw(); }; draw(); addEventListener("resize", draw); }
-  else requestAnimationFrame(loop);
+  requestAnimationFrame(loop);
 })();

@@ -579,4 +579,4 @@ main, .foot { text-shadow: 0 1px 28px rgba(2,10,32,.4); }
   .top li a:not(.btn):hover, .top li a[aria-current]:not(.btn) { background: #EDF2FB; }
   .top li + li { margin-top: 2px; } .top li .btn { margin-top: 8px; padding: 11px 14px; font-size: 17px; text-align: center; }
 }
-@media (prefers-reduced-motion: reduce) { .menu-btn i, .top ul, .top ul.open, .top li, .top .open li { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) and (max-width: 960px) { .top ul { transform: none; transition: opacity .2s, visibility 0s .2s !important; } .top ul.open { transition: opacity .2s, visibility 0s !important; } .top li, .top .open li { transition: none !important; } }
